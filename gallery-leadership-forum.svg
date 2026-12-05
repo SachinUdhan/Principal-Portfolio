@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title-forum">
+  <title id="title-forum">Executive Seminar and Leadership Forum Plate</title>
+  <rect width="800" height="600" fill="#F8F7F3"/>
+  <rect x="32" y="32" width="736" height="536" fill="none" stroke="#14243A" stroke-opacity="0.2" stroke-width="1"/>
+  <rect x="44" y="44" width="712" height="512" fill="none" stroke="#B69A63" stroke-opacity="0.45" stroke-width="0.9"/>
+
+  <!-- Tall Arched Studio Windows -->
+  <g fill="#14243A" fill-opacity="0.06" stroke="#14243A" stroke-opacity="0.28" stroke-width="1.2">
+    <path d="M135 370 V175 A75 75 0 0 1 285 175 V370 Z"/>
+    <path d="M325 370 V175 A75 75 0 0 1 475 175 V370 Z"/>
+    <path d="M515 370 V175 A75 75 0 0 1 665 175 V370 Z"/>
+  </g>
+  <!-- Window mullions -->
+  <g stroke="#14243A" stroke-opacity="0.16" stroke-width="1">
+    <line x1="210" y1="100" x2="210" y2="370"/>
+    <line x1="400" y1="100" x2="400" y2="370"/>
+    <line x1="590" y1="100" x2="590" y2="370"/>
+    <line x1="135" y1="245" x2="285" y2="245"/>
+    <line x1="325" y1="245" x2="475" y2="245"/>
+    <line x1="515" y1="245" x2="665" y2="245"/>
+  </g>
+  <!-- Seminar Table Perspective -->
+  <ellipse cx="400" cy="438" rx="235" ry="58" fill="#14243A" fill-opacity="0.94"/>
+  <ellipse cx="400" cy="434" rx="218" ry="48" fill="none" stroke="#B69A63" stroke-opacity="0.65" stroke-width="1.2"/>
+  <!-- Folio notebooks on table -->
+  <g fill="#F8F7F3" stroke="#B69A63" stroke-width="1">
+    <rect x="248" y="422" width="44" height="24" rx="1.5" transform="rotate(-8 270 434)"/>
+    <rect x="378" y="418" width="46" height="25" rx="1.5"/>
+    <rect x="508" y="422" width="44" height="24" rx="1.5" transform="rotate(8 530 434)"/>
+  </g>
+  <!-- Subtle chair arcs around table -->
+  <g fill="none" stroke="#343A40" stroke-opacity="0.32" stroke-width="1.5">
+    <path d="M210 385 Q240 365 270 385"/>
+    <path d="M370 370 Q400 350 430 370"/>
+    <path d="M530 385 Q560 365 590 385"/>
+  </g>
+  <line x1="110" y1="515" x2="690" y2="515" stroke="#B69A63" stroke-opacity="0.45" stroke-width="1"/>
+</svg>

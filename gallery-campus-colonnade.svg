@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title-colonnade">
+  <title id="title-colonnade">Academic Campus Colonnade Courtyard Plate</title>
+  <rect width="800" height="600" fill="#F8F7F3"/>
+  <rect x="32" y="32" width="736" height="536" fill="none" stroke="#B69A63" stroke-opacity="0.42" stroke-width="1"/>
+
+  <!-- Sky / Courtyard upper recess -->
+  <rect x="64" y="64" width="672" height="400" fill="#14243A" fill-opacity="0.04"/>
+  <!-- Cornice line -->
+  <line x1="64" y1="128" x2="736" y2="128" stroke="#14243A" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="64" y1="138" x2="736" y2="138" stroke="#B69A63" stroke-opacity="0.65" stroke-width="1"/>
+
+  <!-- Four rhythmic colonnade arches -->
+  <g fill="#14243A" fill-opacity="0.08" stroke="#14243A" stroke-opacity="0.45" stroke-width="1.25">
+    <path d="M108 464 V245 A56 56 0 0 1 220 245 V464 Z"/>
+    <path d="M264 464 V245 A56 56 0 0 1 376 245 V464 Z"/>
+    <path d="M420 464 V245 A56 56 0 0 1 532 245 V464 Z"/>
+    <path d="M576 464 V245 A56 56 0 0 1 688 245 V464 Z"/>
+  </g>
+  <!-- Subtle perspective diagonal shadows -->
+  <g fill="#14243A" fill-opacity="0.11">
+    <polygon points="108,464 220,464 285,535 168,535"/>
+    <polygon points="264,464 376,464 441,535 324,535"/>
+    <polygon points="420,464 532,464 597,535 480,535"/>
+    <polygon points="576,464 688,464 736,518 636,535"/>
+  </g>
+  <!-- Courtyard step lines -->
+  <line x1="64" y1="464" x2="736" y2="464" stroke="#14243A" stroke-opacity="0.55" stroke-width="1.5"/>
+  <line x1="64" y1="482" x2="736" y2="482" stroke="#B69A63" stroke-opacity="0.5" stroke-width="1"/>
+  <line x1="64" y1="536" x2="736" y2="536" stroke="#14243A" stroke-opacity="0.25" stroke-width="1"/>
+</svg>
