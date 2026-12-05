@@ -16,5 +16,10 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src"]
+  "include": [
+  "*.ts",
+  "*.tsx",
+  "*.js",
+  "*.jsx"
+]
 }
